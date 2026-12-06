@@ -1,15 +1,16 @@
 # hosting 
-cara hosting gratis 
-1.install localtunnel
+cara hosting gratis
+
+install localtunnel
 - pkg install nodejs
 - npm install -g localtunnel
-2.masuk kefolder
+masuk kefolder
 - cd <folder>
-3.bikin file baru sesuai keyakinan terserah pake kalo gweh pake nano
+bikin file baru sesuai keyakinan terserah pake kalo gweh pake nano
 - nano start.sh
-4.copas code diatas -> simpan dengan klik
+copas code diatas -> simpan dengan klik
 - ctrl o -> enter -> ctrl x
-5.berikan perizinan
+berikan perizinan
 - chmod +x start.sh
-6.jalankan
+jalankan
 - ./start.sh
