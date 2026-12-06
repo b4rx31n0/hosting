@@ -8,7 +8,7 @@ if [ "$pilihan" = "1" ]; then
   php artisan serve --host=0.0.0.0 --port=8000 &
  sleep 5
   echo "Running Cloudflared..."
-  npx localtunnel --port 8000 --subdomain sistempkl
+  npx localtunnel --port 8000 --subdomain <namadomain>
 elif [ "$pilihan" = "2" ]; then
   echo "Running MySQL..."
   mysqld_safe &
@@ -17,7 +17,7 @@ elif [ "$pilihan" = "2" ]; then
   php artisan serve --host=0.0.0.0 --port=8000 &
   sleep 5
   echo "Running Cloudflared..."
-  npx localtunnel --port 8000 --subdomain sistempkl
+  npx localtunnel --port 8000 --subdomain <namadomain>
 else
   echo "pilihan salah"
 fi
