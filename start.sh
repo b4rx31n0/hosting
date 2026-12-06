@@ -1,5 +1,5 @@
 echo "=== MENU SISTEM PKL ==="
-echo "1. linux/windows"
+echo "1. linux"
 echo "2. termux"
 read -p "Pilih (1-2): " pilihan
 
