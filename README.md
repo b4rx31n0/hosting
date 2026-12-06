@@ -24,6 +24,14 @@ sudo apt update
 sudo apt install nodejs npm
 sudo npm install -g localtunnel
 ```
+<summary>🐧 <b>Linux (Arch)</b></summary>
+
+```bash
+sudo pacman -S nodejs npm
+sudo pacman -S -g localtunnel
+```
+</details>
+
 </details>
 
 <details>
