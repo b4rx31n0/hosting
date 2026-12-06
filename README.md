@@ -53,6 +53,7 @@ cd <nama-folder>
 ---
 
 ## 🚀 Cara Pakai
+Buat file start.sh, isi dengan script yang disediakan, lalu jalankan:
 
 ### Linux / Termux
 ```bash
@@ -62,7 +63,7 @@ chmod +x start.sh
 ```
 
 ### Windows
-Buat file `start.bat`, isi dengan script kamu, lalu jalankan:
+Buat file `start.bat`, isi dengan script yang disediakan, lalu jalankan:
 ```bash
 start.bat
 ```
