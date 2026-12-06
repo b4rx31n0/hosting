@@ -53,9 +53,9 @@ cd <nama-folder>
 ---
 
 ## 🚀 Cara Pakai
-Buat file start.sh, isi dengan script yang disediakan, lalu jalankan:
 
 ### Linux / Termux
+Buat file start.sh, isi dengan script yang disediakan, lalu jalankan:
 ```bash
 nano start.sh
 chmod +x start.sh
