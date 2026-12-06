@@ -1,16 +1,60 @@
-# hosting 
-cara hosting gratis
+## 🧰 Platform yang Didukung
+✅ Android (Termux) &nbsp;|&nbsp; ✅ Linux &nbsp;|&nbsp; ✅ Windows &nbsp;|&nbsp; ✅ macOS
 
-install localtunnel
-- pkg install nodejs
-- npm install -g localtunnel
-masuk kefolder
-- cd <folder>
-bikin file baru sesuai keyakinan terserah pake kalo gweh pake nano
-- nano start.sh
-copas code diatas -> simpan dengan klik
-- ctrl o -> enter -> ctrl x
-berikan perizinan
-- chmod +x start.sh
-jalankan
-- ./start.sh
+---
+
+## ⚙️ Instalasi
+
+### 1️⃣ Install Node.js & Localtunnel
+
+<details open>
+<summary>📱 <b>Termux (Android)</b></summary>
+
+```bash
+pkg install nodejs
+npm install -g localtunnel
+```
+</details>
+
+<details>
+<summary>🐧 <b>Linux (Debian/Ubuntu)</b></summary>
+
+```bash
+sudo apt update
+sudo apt install nodejs npm
+sudo npm install -g localtunnel
+```
+</details>
+
+<details>
+<summary>🪟 <b>Windows</b></summary>
+
+1. Download dan install Node.js dari [nodejs.org](https://nodejs.org)
+2. Buka **Command Prompt** atau **PowerShell**, lalu:
+
+```bash
+npm install -g localtunnel
+```
+</details>
+
+### 2️⃣ Masuk ke folder project
+```bash
+cd <nama-folder>
+```
+
+---
+
+## 🚀 Cara Pakai
+
+### Linux / Termux
+```bash
+nano start.sh
+chmod +x start.sh
+./start.sh
+```
+
+### Windows
+Buat file `start.bat`, isi dengan script kamu, lalu jalankan:
+```bash
+start.bat
+```
